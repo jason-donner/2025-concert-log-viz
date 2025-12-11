@@ -1,0 +1,16 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Tableau temporary files
+*.twbr
+*.tbm
+
+# Python/Data temp files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual Environments
+.venv/
+env/
