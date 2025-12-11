@@ -1,194 +1,186 @@
-Date,Venue,Artist,Event Type,Full Address,City,State,Zip Code,Latitude,Longitude
-1/8/2025,SubT,Snow Ellet,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-1/8/2025,SubT,EMWAY?,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-1/8/2025,SubT,YAAMC,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-1/11/2025,Salt Shed,Ben Quad,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207
-1/11/2025,Salt Shed,Koyo,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207
-1/11/2025,Salt Shed,Origami Angel,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207
-1/11/2025,Salt Shed,Knuckle Puck,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207
-2/7/2025,Beat Kitchen,Tenmonthsummer,Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122
-2/7/2025,Beat Kitchen,Potionseller,Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122
-2/7/2025,Beat Kitchen,FinalBossFight!,Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122
-2/7/2025,Beat Kitchen,Arcadia Grey,Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122
-2/21/2025,Gman Tavern,Moosecreek Park,Standard Concert,"3740 N Clark St, Chicago, IL 60613",Chicago,IL,60613,41.951500,-87.659089
-2/21/2025,Gman Tavern,Bottom Bracket,Standard Concert,"3740 N Clark St, Chicago, IL 60613",Chicago,IL,60613,41.951500,-87.659089
-2/21/2025,Gman Tavern,Arcadia Grey,Standard Concert,"3740 N Clark St, Chicago, IL 60613",Chicago,IL,60613,41.951500,-87.659089
-2/21/2025,Gman Tavern,Palette Knife,Standard Concert,"3740 N Clark St, Chicago, IL 60613",Chicago,IL,60613,41.951500,-87.659089
-2/22/2025,X-Ray Arcade,Garden Home,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-2/22/2025,X-Ray Arcade,Palette Knife,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-2/22/2025,X-Ray Arcade,Red Sun,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-2/22/2025,X-Ray Arcade,Combat,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-2/22/2025,X-Ray Arcade,Slow Joy,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-2/22/2025,X-Ray Arcade,YAAMC,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-2/22/2025,X-Ray Arcade,Harrison Gordon,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-2/23/2025,X-Ray Arcade,Moosecreek Park,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-2/23/2025,X-Ray Arcade,Muted Color,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-2/23/2025,X-Ray Arcade,Summerbruise,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-2/23/2025,X-Ray Arcade,EMWAY?,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-2/23/2025,X-Ray Arcade,Frail Body,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-2/23/2025,X-Ray Arcade,Michael Cera Palin,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-2/23/2025,X-Ray Arcade,Sincere Engineer,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-4/6/2025,Beat Kitchen,Combat,Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122
-4/6/2025,Beat Kitchen,Forests,Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122
-4/11/2025,Metro,Ben Quad,Standard Concert,"3730 N Clark St, Chicago, IL 60613",Chicago,IL,60613,41.949784,-87.659003
-4/11/2025,Metro,Harrison Gordon,Standard Concert,"3730 N Clark St, Chicago, IL 60613",Chicago,IL,60613,41.949784,-87.659003
-4/11/2025,Metro,Free Throw,Standard Concert,"3730 N Clark St, Chicago, IL 60613",Chicago,IL,60613,41.949784,-87.659003
-4/18/2025,Cactus Club,Endswell,Standard Concert,"2496 S Wentworth Ave, Milwaukee, WI 53207",Milwaukee,WI,53207,42.99903,-87.890202
-4/18/2025,Cactus Club,See Through Person,Standard Concert,"2496 S Wentworth Ave, Milwaukee, WI 53207",Milwaukee,WI,53207,42.99903,-87.890202
-4/18/2025,Cactus Club,Tiny Voices,Standard Concert,"2496 S Wentworth Ave, Milwaukee, WI 53207",Milwaukee,WI,53207,42.99903,-87.890202
-4/18/2025,Cactus Club,Kerosene Heights,Standard Concert,"2496 S Wentworth Ave, Milwaukee, WI 53207",Milwaukee,WI,53207,42.99903,-87.890202
-4/19/2025,Bookclub,See Through Person,Standard Concert,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313
-4/19/2025,Bookclub,Antillion,Standard Concert,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313
-4/19/2025,Bookclub,Garden Home,Standard Concert,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313
-4/19/2025,Bookclub,Tenmonthsummer,Standard Concert,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313
-4/19/2025,Bookclub,Townies,Standard Concert,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313
-5/2/2025,X-Ray Arcade,EMWAY?,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-5/2/2025,X-Ray Arcade,Punxsutawney,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-5/2/2025,X-Ray Arcade,Vs. Self,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-5/4/2025,Vivarium,Arm'S Length,Standard Concert,"1818 N Farwell Ave, Milwaukee, WI 53202",Milwaukee,WI,53202,43.054304,-87.890583
-5/4/2025,Vivarium,Riley!,Standard Concert,"1818 N Farwell Ave, Milwaukee, WI 53202",Milwaukee,WI,53202,43.054304,-87.890583
-5/4/2025,Vivarium,Bike Routes,Standard Concert,"1818 N Farwell Ave, Milwaukee, WI 53202",Milwaukee,WI,53202,43.054304,-87.890583
-5/24/2025,SubT,Equipment,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-5/24/2025,SubT,Arcadia Grey,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-5/24/2025,SubT,Sports.,Standard Concert,"2012 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-5/24/2025,SubT,Ok Cool,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-6/7/2025,High Noon Saloon,Tiny Voices,Standard Concert,"701 E Washington Ave, Madison, WI 53703",Madison,WI,53703,43.079719,-89.376296
-6/7/2025,High Noon Saloon,Garden Home,Standard Concert,"701 E Washington Ave, Madison, WI 53703",Madison,WI,53703,43.079719,-89.376296
-6/7/2025,High Noon Saloon,Palette Knife,Standard Concert,"701 E Washington Ave, Madison, WI 53703",Madison,WI,53703,43.079719,-89.376296
-6/7/2025,High Noon Saloon,EMWAY?,Standard Concert,"701 E Washington Ave, Madison, WI 53703",Madison,WI,53703,43.079719,-89.376296
-6/7/2025,High Noon Saloon,Arcadia Grey,Standard Concert,"701 E Washington Ave, Madison, WI 53703",Madison,WI,53703,43.079719,-89.376296
-6/9/2025,Bottom Lounge,Arm'S Length,Standard Concert,"1375 W Lake St, Chicago, IL 60607",Chicago,IL,60607,41.88538,-87.661667
-6/9/2025,Bottom Lounge,Charmer,Standard Concert,"1375 W Lake St, Chicago, IL 60607",Chicago,IL,60607,41.88538,-87.661667
-6/9/2025,Bottom Lounge,Wakelee,Standard Concert,"1375 W Lake St, Chicago, IL 60607",Chicago,IL,60607,41.88538,-87.661667
-6/10/2025,SubT,Hot Mulligan,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-6/10/2025,SubT,Harrison Gordon,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-6/13/2025,Howards Club H,Harrison Gordon,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Home Is Where,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Carly Cosgrove,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Awakebutstillinbed,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Equipment,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Ekko Astral,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Monstertruck Firetruck,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Keep For Cheap,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Kerosene Heights,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Pretty Bitter,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Red Sun,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Summerbruise,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Tiny Voices,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Bottom Bracket,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Boy Clothes,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Brain Weasels,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Career Day,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Cinema Stare,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Clipboards,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Dear Maryanne,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,The Dartmoors,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Echo,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Ellie Hart,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Fend,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Fetch Quest,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Finalbossfight!,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Palette Knife,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Haunt Dog,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Heccra,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Latergator,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Leisure Hour,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Moosecreek Park,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Mud Whale,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Nicoteens,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Ok Cuddle,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Rookie Park,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Strelitzia,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Hemmingway Lane,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Topiary Creatures,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Ultra Deluxe,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Waving,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Wise Disguise,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,32 Bit Operator,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,95Corolla,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/13/2025,Howards Club H,Memory Gardens,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304
-6/27/2025,SubT,Moosecreek Park,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-6/27/2025,SubT,Endswell,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-6/27/2025,SubT,Dad Bod,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-6/27/2025,SubT,Pomfret,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-8/9/2025,Historic Masonic Temple,Arm'S Length,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Ben Quad,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Pet Symmetry,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Michael Cera Palin,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Riley!,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Cliffdiver,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Worst Party Ever,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Oolong,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Jetty Bones,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Arcadia Grey,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Savings,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Stars Hollow,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Aren'T We Amphibians,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Bouquet,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Pulses.,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Good Sleepy,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Robo Pumpkin,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Forest Green,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Mud Whale,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Car Crash Rhetoric,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Vera Noir,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,No Problemo!,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Tequila Mockingbird,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Antighost,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Former Critics,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Hemmingway Lane,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Mt. Oriander,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Dad Caps,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/9/2025,Historic Masonic Temple,Red Ice,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394
-8/20/2025,Reckless Records,Hot Mulligan,Showcase: Record Release Show,"1379 N Milwaukee Ave, Chicago, IL 60622",Chicago,IL,60622,41.910534,-87.689943
-8/29/2025,SubT,Tenmonthsummer,Event: We're Trying Records 10 Year Celebration,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-8/29/2025,SubT,Ground Swell,Event: We're Trying Records 10 Year Celebration,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-8/29/2025,SubT,Checkmate,Event: We're Trying Records 10 Year Celebration,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-8/29/2025,SubT,Scarlett Street,Event: We're Trying Records 10 Year Celebration,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-8/29/2025,SubT,Motion Sick,Event: We're Trying Records 10 Year Celebration,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-8/29/2025,SubT,Year Twins,Event: We're Trying Records 10 Year Celebration,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-8/29/2025,SubT,Townies,Event: We're Trying Records 10 Year Celebration,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001
-9/11/2025,Salt Shed,Tssf,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207
-9/11/2025,Salt Shed,Neck Deep,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207
-9/11/2025,Salt Shed,Origami Angel,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207
-9/14/2025,Reckless Records,Saturdays At Your Place,Showcase: Record Release Show,"1379 N Milwaukee Ave, Chicago, IL 60622",Chicago,IL,60622,41.910534,-87.689943
-9/28/2025,X-Ray Arcade,Sports.,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-9/28/2025,X-Ray Arcade,Arcadia Grey,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-9/28/2025,X-Ray Arcade,Leisure Hour,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-9/28/2025,X-Ray Arcade,Tiny Voices,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-11/8/2025,The Rigby,Moosecreek Park,Festival: Homiefest,"119 E Main St, Madison, WI 53703",Madison,WI,53703,43.074986,-89.38367
-11/8/2025,The Rigby,Endswell,Festival: Homiefest,"119 E Main St, Madison, WI 53703",Madison,WI,53703,43.074986,-89.38367
-11/8/2025,The Rigby,Swiss Army Wife,Festival: Homiefest,"119 E Main St, Madison, WI 53703",Madison,WI,53703,43.074986,-89.38367
-11/8/2025,The Rigby,Dear Maryanne,Festival: Homiefest,"119 E Main St, Madison, WI 53703",Madison,WI,53703,43.074986,-89.38367
-11/8/2025,The Rigby,Oolong,Festival: Homiefest,"119 E Main St, Madison, WI 53703",Madison,WI,53703,43.074986,-89.38367
-11/8/2025,The Rigby,Summerbruise,Festival: Homiefest,"119 E Main St, Madison, WI 53703",Madison,WI,53703,43.074986,-89.38367
-11/8/2025,The Rigby,EMWAY?,Festival: Homiefest,"119 E Main St, Madison, WI 53703",Madison,WI,53703,43.074986,-89.38367
-11/8/2025,The Rigby,Joie De Vivre,Festival: Homiefest,"119 E Main St, Madison, WI 53703",Madison,WI,53703,43.074986,-89.38367
-11/21/2025,The Crofoot Ballroom,Saturdays At Your Place,Standard Concert,"1 S Saginaw St, Pontiac, MI 48342",Pontiac,MI,48342,42.63661,-83.294252
-11/21/2025,The Crofoot Ballroom,Prince Daddy & The Hyena,Standard Concert,"1 S Saginaw St, Pontiac, MI 48342",Pontiac,MI,48342,42.63661,-83.294252
-11/21/2025,The Crofoot Ballroom,Trsh,Standard Concert,"1 S Saginaw St, Pontiac, MI 48342",Pontiac,MI,48342,42.63661,-83.294252
-11/21/2025,The Crofoot Ballroom,Carly Cosgrove,Standard Concert,"1 S Saginaw St, Pontiac, MI 48342",Pontiac,MI,48342,42.63661,-83.294252
-11/21/2025,The Crofoot Ballroom,Riley!,Standard Concert,"1 S Saginaw St, Pontiac, MI 48342",Pontiac,MI,48342,42.63661,-83.294252
-11/21/2025,The Crofoot Ballroom,Thoughts On Bowling,Standard Concert,"1 S Saginaw St, Pontiac, MI 48342",Pontiac,MI,48342,42.63661,-83.294252
-11/21/2025,The Crofoot Ballroom,Kerosene Heights,Standard Concert,"1 S Saginaw St, Pontiac, MI 48342",Pontiac,MI,48342,42.63661,-83.294252
-11/22/2025,Bottom Lounge,Saturdays At Your Place,Standard Concert,"1375 W Lake St, Chicago, IL 60607",Chicago,IL,60607,41.88538,-87.661667
-11/22/2025,Bottom Lounge,Carly Cosgrove,Standard Concert,"1375 W Lake St, Chicago, IL 60607",Chicago,IL,60607,41.88538,-87.661667
-11/22/2025,Bottom Lounge,Riley!,Standard Concert,"1375 W Lake St, Chicago, IL 60607",Chicago,IL,60607,41.88538,-87.661667
-12/4/2025,Salt Shed,Hot Mulligan,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207
-12/4/2025,Salt Shed,Drug Church,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207
-12/4/2025,Salt Shed,Anxious,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207
-12/4/2025,Salt Shed,Arm'S Length,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207
-12/7/2025,X-Ray Arcade,Harrison Gordon,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-12/7/2025,X-Ray Arcade,Heart To Gold,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-12/7/2025,X-Ray Arcade,Aren't We Amphibians,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-12/7/2025,X-Ray Arcade,EMWAY?,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709
-12/13/2025,Bookclub,Tenmonthsummer,Showcase: Fate Lines 1 Year Anniversary Show,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313
-12/13/2025,Bookclub,Lavender Point,Showcase: Fate Lines 1 Year Anniversary Show,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313
-12/13/2025,Bookclub,Endswell,Showcase: Fate Lines 1 Year Anniversary Show,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313
-12/13/2025,Bookclub,Antillion,Showcase: Fate Lines 1 Year Anniversary Show,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313
-12/13/2025,Bookclub,SAMEOLDSTORY!,Showcase: Fate Lines 1 Year Anniversary Show,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313
-12/13/2025,Bookclub,Memory Gardens,Showcase: Fate Lines 1 Year Anniversary Show,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313
-12/14/2025,Beat Kitchen,Empire! Empire! (I Was A Lonely Estate),Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122
-12/14/2025,Beat Kitchen,Joie De Vivre,Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122
-12/14/2025,Beat Kitchen,Pet Symmetry,Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122
-12/14/2025,Beat Kitchen,Bottom Bracket,Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122
+Date,Venue,Artist,Event Type,Full Address,City,State,Zip Code,Latitude,Longitude,Distance from Home (Miles)
+2025-01-08,SubT,Snow Ellet,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-01-08,SubT,EMWAY?,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-01-08,SubT,YAAMC,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-01-11,Salt Shed,Ben Quad,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207,33.234805251532975
+2025-01-11,Salt Shed,Koyo,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207,33.234805251532975
+2025-01-11,Salt Shed,Origami Angel,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207,33.234805251532975
+2025-01-11,Salt Shed,Knuckle Puck,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207,33.234805251532975
+2025-02-07,Beat Kitchen,Tenmonthsummer,Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122,31.59039813628801
+2025-02-07,Beat Kitchen,Potionseller,Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122,31.59039813628801
+2025-02-07,Beat Kitchen,FinalBossFight!,Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122,31.59039813628801
+2025-02-07,Beat Kitchen,Arcadia Grey,Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122,31.59039813628801
+2025-02-21,Gman Tavern,Moosecreek Park,Standard Concert,"3740 N Clark St, Chicago, IL 60613",Chicago,IL,60613,41.9515,-87.659089,32.53912761128345
+2025-02-21,Gman Tavern,Bottom Bracket,Standard Concert,"3740 N Clark St, Chicago, IL 60613",Chicago,IL,60613,41.9515,-87.659089,32.53912761128345
+2025-02-21,Gman Tavern,Arcadia Grey,Standard Concert,"3740 N Clark St, Chicago, IL 60613",Chicago,IL,60613,41.9515,-87.659089,32.53912761128345
+2025-02-21,Gman Tavern,Palette Knife,Standard Concert,"3740 N Clark St, Chicago, IL 60613",Chicago,IL,60613,41.9515,-87.659089,32.53912761128345
+2025-02-22,X-Ray Arcade,Garden Home,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-02-22,X-Ray Arcade,Palette Knife,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-02-22,X-Ray Arcade,Red Sun,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-02-22,X-Ray Arcade,Combat,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-02-22,X-Ray Arcade,Slow Joy,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-02-22,X-Ray Arcade,YAAMC,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-02-22,X-Ray Arcade,Harrison Gordon,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-02-23,X-Ray Arcade,Moosecreek Park,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-02-23,X-Ray Arcade,Muted Color,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-02-23,X-Ray Arcade,Summerbruise,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-02-23,X-Ray Arcade,EMWAY?,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-02-23,X-Ray Arcade,Frail Body,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-02-23,X-Ray Arcade,Michael Cera Palin,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-02-23,X-Ray Arcade,Sincere Engineer,Festival: Burn Bright MKE,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-04-06,Beat Kitchen,Combat,Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122,31.59039813628801
+2025-04-06,Beat Kitchen,Forests,Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122,31.59039813628801
+2025-04-11,Metro,Ben Quad,Standard Concert,"3730 N Clark St, Chicago, IL 60613",Chicago,IL,60613,41.949784,-87.659003,32.565226485882135
+2025-04-11,Metro,Harrison Gordon,Standard Concert,"3730 N Clark St, Chicago, IL 60613",Chicago,IL,60613,41.949784,-87.659003,32.565226485882135
+2025-04-11,Metro,Free Throw,Standard Concert,"3730 N Clark St, Chicago, IL 60613",Chicago,IL,60613,41.949784,-87.659003,32.565226485882135
+2025-04-18,Cactus Club,Endswell,Standard Concert,"2496 S Wentworth Ave, Milwaukee, WI 53207",Milwaukee,WI,53207,42.99903,-87.890202,69.51523992300892
+2025-04-18,Cactus Club,See Through Person,Standard Concert,"2496 S Wentworth Ave, Milwaukee, WI 53207",Milwaukee,WI,53207,42.99903,-87.890202,69.51523992300892
+2025-04-18,Cactus Club,Tiny Voices,Standard Concert,"2496 S Wentworth Ave, Milwaukee, WI 53207",Milwaukee,WI,53207,42.99903,-87.890202,69.51523992300892
+2025-04-18,Cactus Club,Kerosene Heights,Standard Concert,"2496 S Wentworth Ave, Milwaukee, WI 53207",Milwaukee,WI,53207,42.99903,-87.890202,69.51523992300892
+2025-04-19,Bookclub,See Through Person,Standard Concert,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313,32.720898558704405
+2025-04-19,Bookclub,Antillion,Standard Concert,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313,32.720898558704405
+2025-04-19,Bookclub,Garden Home,Standard Concert,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313,32.720898558704405
+2025-04-19,Bookclub,Tenmonthsummer,Standard Concert,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313,32.720898558704405
+2025-04-19,Bookclub,Townies,Standard Concert,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313,32.720898558704405
+2025-05-02,X-Ray Arcade,EMWAY?,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-05-02,X-Ray Arcade,Punxsutawney,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-05-02,X-Ray Arcade,Vs. Self,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-05-04,Vivarium,Arm's Length,Standard Concert,"1818 N Farwell Ave, Milwaukee, WI 53202",Milwaukee,WI,53202,43.054304,-87.890583,73.17365380491512
+2025-05-04,Vivarium,Riley!,Standard Concert,"1818 N Farwell Ave, Milwaukee, WI 53202",Milwaukee,WI,53202,43.054304,-87.890583,73.17365380491512
+2025-05-04,Vivarium,Bike Routes,Standard Concert,"1818 N Farwell Ave, Milwaukee, WI 53202",Milwaukee,WI,53202,43.054304,-87.890583,73.17365380491512
+2025-05-24,SubT,Equipment,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-05-24,SubT,Arcadia Grey,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-05-24,SubT,Sports.,Standard Concert,"2012 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-05-24,SubT,Ok Cool,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-06-07,High Noon Saloon,Tiny Voices,Standard Concert,"701 E Washington Ave, Madison, WI 53703",Madison,WI,53703,43.079719,-89.376296,91.1294422438698
+2025-06-07,High Noon Saloon,Garden Home,Standard Concert,"701 E Washington Ave, Madison, WI 53703",Madison,WI,53703,43.079719,-89.376296,91.1294422438698
+2025-06-07,High Noon Saloon,Palette Knife,Standard Concert,"701 E Washington Ave, Madison, WI 53703",Madison,WI,53703,43.079719,-89.376296,91.1294422438698
+2025-06-07,High Noon Saloon,EMWAY?,Standard Concert,"701 E Washington Ave, Madison, WI 53703",Madison,WI,53703,43.079719,-89.376296,91.1294422438698
+2025-06-07,High Noon Saloon,Arcadia Grey,Standard Concert,"701 E Washington Ave, Madison, WI 53703",Madison,WI,53703,43.079719,-89.376296,91.1294422438698
+2025-06-09,Bottom Lounge,Arm's Length,Standard Concert,"1375 W Lake St, Chicago, IL 60607",Chicago,IL,60607,41.88538,-87.661667,33.5444174269074
+2025-06-09,Bottom Lounge,Charmer,Standard Concert,"1375 W Lake St, Chicago, IL 60607",Chicago,IL,60607,41.88538,-87.661667,33.5444174269074
+2025-06-09,Bottom Lounge,Wakelee,Standard Concert,"1375 W Lake St, Chicago, IL 60607",Chicago,IL,60607,41.88538,-87.661667,33.5444174269074
+2025-06-10,SubT,Hot Mulligan,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-06-10,SubT,Harrison Gordon,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-06-13,Howards Club H,Harrison Gordon,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Home Is Where,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Carly Cosgrove,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Awakebutstillinbed,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Equipment,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Ekko Astral,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Monstertruck Firetruck,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Keep For Cheap,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Kerosene Heights,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Pretty Bitter,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Red Sun,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Summerbruise,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Tiny Voices,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Bottom Bracket,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Boy Clothes,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Brain Weasels,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Career Day,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Cinema Stare,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Clipboards,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Dear Maryanne,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,The Dartmoors,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Echo,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Ellie Hart,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Fend,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Fetch Quest,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Finalbossfight!,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Palette Knife,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Haunt Dog,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Heccra,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Latergator,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Leisure Hour,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Moosecreek Park,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Mud Whale,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Nicoteens,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Ok Cuddle,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Rookie Park,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Strelitzia,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Hemmingway Lane,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Topiary Creatures,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Ultra Deluxe,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Waving,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Wise Disguise,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,32 Bit Operator,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,95Corolla,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-13,Howards Club H,Memory Gardens,Festival: Fauxchella,"210 N Main St, Bowling Green, OH 43402",Bowling Green,OH,43402,41.376314,-83.650304,243.21845699726654
+2025-06-27,SubT,Moosecreek Park,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-06-27,SubT,Endswell,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-06-27,SubT,Dad Bod,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-06-27,SubT,Pomfret,Standard Concert,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-08-09,Historic Masonic Temple,Arm's Length,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Ben Quad,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Pet Symmetry,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Michael Cera Palin,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Riley!,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Cliffdiver,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Worst Party Ever,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Oolong,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Jetty Bones,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Arcadia Grey,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Savings,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Stars Hollow,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Aren't We Amphibians,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Bouquet,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Pulses.,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Good Sleepy,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Robo Pumpkin,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Forest Green,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Mud Whale,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Car Crash Rhetoric,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Vera Noir,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,No Problemo!,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Tequila Mockingbird,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Antighost,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Former Critics,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Hemmingway Lane,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Mt. Oriander,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Dad Caps,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-09,Historic Masonic Temple,Red Ice,Festival: Excellency,"700 N Madison Ave, Bay City, MI 48708",Bay City,MI,48708,43.596945,-83.884394,247.6081729849104
+2025-08-20,Reckless Records,Hot Mulligan,Showcase: Record Release Show,"1379 N Milwaukee Ave, Chicago, IL 60622",Chicago,IL,60622,41.910534,-87.689943,31.642821354905095
+2025-08-29,SubT,Tenmonthsummer,Event: We're Trying Records 10 Year Celebration,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-08-29,SubT,Ground Swell,Event: We're Trying Records 10 Year Celebration,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-08-29,SubT,Checkmate,Event: We're Trying Records 10 Year Celebration,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-08-29,SubT,Scarlett Street,Event: We're Trying Records 10 Year Celebration,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-08-29,SubT,Motion Sick,Event: We're Trying Records 10 Year Celebration,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-08-29,SubT,Year Twins,Event: We're Trying Records 10 Year Celebration,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-08-29,SubT,Townies,Event: We're Trying Records 10 Year Celebration,"2011 W North Ave, Chicago, IL 60647",Chicago,IL,60647,41.91037,-87.678001,32.236527966827296
+2025-09-11,Salt Shed,Tssf,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207,33.234805251532975
+2025-09-11,Salt Shed,Neck Deep,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207,33.234805251532975
+2025-09-11,Salt Shed,Origami Angel,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207,33.234805251532975
+2025-09-14,Reckless Records,Saturdays At Your Place,Showcase: Record Release Show,"1379 N Milwaukee Ave, Chicago, IL 60622",Chicago,IL,60622,41.910534,-87.689943,31.642821354905095
+2025-09-28,X-Ray Arcade,Sports.,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-09-28,X-Ray Arcade,Arcadia Grey,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-09-28,X-Ray Arcade,Leisure Hour,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-09-28,X-Ray Arcade,Tiny Voices,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-11-08,The Rigby,Moosecreek Park,Festival: Homiefest,"119 E Main St, Madison, WI 53703",Madison,WI,53703,43.074986,-89.38367,91.102391565026
+2025-11-08,The Rigby,Endswell,Festival: Homiefest,"119 E Main St, Madison, WI 53703",Madison,WI,53703,43.074986,-89.38367,91.102391565026
+2025-11-08,The Rigby,Swiss Army Wife,Festival: Homiefest,"119 E Main St, Madison, WI 53703",Madison,WI,53703,43.074986,-89.38367,91.102391565026
+2025-11-08,The Rigby,Dear Maryanne,Festival: Homiefest,"119 E Main St, Madison, WI 53703",Madison,WI,53703,43.074986,-89.38367,91.102391565026
+2025-11-08,The Rigby,Oolong,Festival: Homiefest,"119 E Main St, Madison, WI 53703",Madison,WI,53703,43.074986,-89.38367,91.102391565026
+2025-11-08,The Rigby,Summerbruise,Festival: Homiefest,"119 E Main St, Madison, WI 53703",Madison,WI,53703,43.074986,-89.38367,91.102391565026
+2025-11-08,The Rigby,EMWAY?,Festival: Homiefest,"119 E Main St, Madison, WI 53703",Madison,WI,53703,43.074986,-89.38367,91.102391565026
+2025-11-08,The Rigby,Joie De Vivre,Festival: Homiefest,"119 E Main St, Madison, WI 53703",Madison,WI,53703,43.074986,-89.38367,91.102391565026
+2025-11-22,Bottom Lounge,Carly Cosgrove,Standard Concert,"1375 W Lake St, Chicago, IL 60607",Chicago,IL,60607,41.88538,-87.661667,33.5444174269074
+2025-11-22,Bottom Lounge,Riley!,Standard Concert,"1375 W Lake St, Chicago, IL 60607",Chicago,IL,60607,41.88538,-87.661667,33.5444174269074
+2025-12-04,Salt Shed,Hot Mulligan,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207,33.234805251532975
+2025-12-04,Salt Shed,Drug Church,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207,33.234805251532975
+2025-12-04,Salt Shed,Anxious,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207,33.234805251532975
+2025-12-04,Salt Shed,Arm's Length,Standard Concert,"1357 N Elston Ave, Chicago, IL 60642",Chicago,IL,60642,41.906736,-87.659207,33.234805251532975
+2025-12-07,X-Ray Arcade,Harrison Gordon,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-12-07,X-Ray Arcade,Heart To Gold,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-12-07,X-Ray Arcade,Aren't We Amphibians,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-12-07,X-Ray Arcade,EMWAY?,Standard Concert,"5036 S Packard Ave, Cudahy, WI 53110",Cudahy,WI,53110,42.952948,-87.859709,66.95772697009973
+2025-12-13,Bookclub,Tenmonthsummer,Showcase: Fate Lines 1 Year Anniversary Show,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313,32.720898558704405
+2025-12-13,Bookclub,Lavender Point,Showcase: Fate Lines 1 Year Anniversary Show,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313,32.720898558704405
+2025-12-13,Bookclub,Endswell,Showcase: Fate Lines 1 Year Anniversary Show,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313,32.720898558704405
+2025-12-13,Bookclub,Antillion,Showcase: Fate Lines 1 Year Anniversary Show,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313,32.720898558704405
+2025-12-13,Bookclub,SAMEOLDSTORY!,Showcase: Fate Lines 1 Year Anniversary Show,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313,32.720898558704405
+2025-12-13,Bookclub,Memory Gardens,Showcase: Fate Lines 1 Year Anniversary Show,"2871 N Lincoln Ave, Chicago, IL 60657",Chicago,IL,60657,41.933876,-87.660313,32.720898558704405
+2025-12-14,Beat Kitchen,Empire! Empire! (I Was A Lonely Estate),Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122,31.59039813628801
+2025-12-14,Beat Kitchen,Joie De Vivre,Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122,31.59039813628801
+2025-12-14,Beat Kitchen,Pet Symmetry,Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122,31.59039813628801
+2025-12-14,Beat Kitchen,Bottom Bracket,Standard Concert,"2100 W Belmont Ave, Chicago, IL 60618",Chicago,IL,60618,41.939659,-87.681122,31.59039813628801
